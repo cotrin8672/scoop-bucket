@@ -1,17 +1,22 @@
 {
-    "version": "0.1.37",
+    "version": "0.1.40",
     "description": "Keyboard launcher written in Blood",
     "homepage": "https://github.com/anomalyco/switchblade",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anomalyco/switchblade/releases/download/v0.1.37/Switchblade-0.1.37-windows-x64.zip",
-            "hash": "27e975b99172ff90d9240e522bd8e0f72280bae849563c1b919232f60331b2d4",
-            "extract_dir": "Switchblade-0.1.37-windows-x64"
+            "url": "https://github.com/anomalyco/switchblade/releases/download/v0.1.40/Switchblade-0.1.40-windows-x64.zip",
+            "hash": "d66c696092d8b24ab9335390bb6b9b752eef91058fd937cd82506b0176f71738",
+            "extract_dir": "Switchblade-0.1.40-windows-x64"
         }
     },
     "bin": "switchblade.exe",
-    "shortcuts": [["switchblade.exe", "Switchblade"]],
+    "shortcuts": [
+        [
+            "switchblade.exe",
+            "Switchblade"
+        ]
+    ],
     "checkver": "github",
     "autoupdate": {
         "architecture": {
